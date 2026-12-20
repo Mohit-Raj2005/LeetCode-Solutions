@@ -44,7 +44,7 @@ class Solution {
         for(int rowIndex = 0; rowIndex <n ; rowIndex++){
             if(isSafeToPlace(rowIndex, colIndex, boards, n)){
                 boards[rowIndex][colIndex] = 1;
-                ans += solve(boards, colIndex + 1, n);
+                ans = ans + solve(boards, colIndex + 1, n);
                 boards[rowIndex][colIndex] = 0;
             }
         }
