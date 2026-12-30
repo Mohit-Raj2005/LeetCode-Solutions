@@ -53,3 +53,35 @@ class Solution {
         return answer;
     }
 }
+
+
+
+
+// we should use split function over here 
+
+// class Solution {
+//     public String[] uncommonFromSentences(String s1, String s2) {
+//         String[] sp1 = s1.split(" ");
+//         String[] sp2= s2.split(" ");
+//         ArrayList <String> l = new ArrayList<>();
+//         HashMap<String,Integer> m = new HashMap<>();
+        
+        
+//         for(String word:sp1){
+//             m.put(word,m.getOrDefault(word,0)+1);
+//         }
+//         for(String word:sp2){
+//             m.put(word,m.getOrDefault(word,0)+1);
+//         }
+        
+//         for(Map.Entry<String,Integer> e:m.entrySet()){
+//             if(e.getValue()==1){
+//                 l.add(e.getKey());
+//             }
+//         }
+//         String res[]  =new String[l.size()];
+//         l.toArray(res);
+
+//         return res;
+//     }
+// }
