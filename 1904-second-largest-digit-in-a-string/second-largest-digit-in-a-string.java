@@ -20,3 +20,6 @@ class Solution {
         return distinctDigits[distinctDigits.length - 2];
     }
 }
+
+
+// we can use Character.isDigit() function which can make our solution more efficient 
